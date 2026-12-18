@@ -1,0 +1,39 @@
+# Database credentials
+.env
+.env.*
+!.env.example
+
+# Datasets
+data/raw/
+data/interim/
+data/processed/
+*.csv
+*.xlsx
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# Database backups
+*.dump
+*.backup
+
+# IDE settings
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
