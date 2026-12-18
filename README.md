@@ -75,7 +75,7 @@ The video demonstrates the interactive features of the
 Power BI dashboard, including report navigation, market
 filters, country-level drill-through and custom tooltips.
 
-PASTE_VIDEO_URL_HERE
+(https://github.com/user-attachments/assets/55673a11-a5b5-4c95-b269-4c89ffce1fe9)
 
 
 ## Dashboard Overview
