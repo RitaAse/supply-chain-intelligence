@@ -1,5 +1,19 @@
 # Business Analysis
 
+[← Back to Project Overview](../README.md)
+
+## Table of Contents
+
+- [Business Objective](#business-objective)
+- [Analysis Scope](#analysis-scope)
+- [Order and Delivery Performance](#1-order-and-delivery-performance)
+- [Transportation and Logistics Performance](#2-transportation-and-logistics-performance)
+- [Financial and Commercial Performance](#3-financial-and-commercial-performance)
+- [Order Cancellation Exposure](#4-order-cancellation-exposure)
+- [Business Improvement Priorities](#5-business-improvement-priorities)
+- [Limitations](#6-limitations)
+- [Conclusion](#conclusion)
+
 ## Business Objective
 
 The objective of this project is to evaluate supply chain performance, identify operational and commercial challenges, and recommend areas for business improvement.
@@ -162,3 +176,6 @@ Standard Class presents the largest volume-based shipping improvement opportunit
 Commercial improvements should focus on reducing loss-making transactions, reviewing underperforming business segments and identifying preventable cancellations.
 
 Potential improvement opportunities are quantified in the [Business Value Assessment](business_value_assessment.md).
+
+
+[↑ Back to Top](#business-analysis)

@@ -1,5 +1,15 @@
 # Business Value Assessment
 
+[← Back to Project Overview](../README.md)
+
+## Table of Contents
+
+- [Operational Improvement — Standard Class](#1-operational-improvement--standard-class)
+- [Commercial Improvement — Germany](#2-commercial-improvement--germany)
+- [Cancellation Exposure](#3-cancellation-exposure)
+- [Assumptions and Limitations](#assumptions-and-limitations)
+- [Conclusion](#conclusion)
+
 This assessment illustrates the potential operational and commercial value of addressing selected findings from the supply chain analysis.
 
 The scenarios are hypothetical and do not represent achieved improvements.
@@ -85,3 +95,5 @@ However, the available data does not establish how many cancellations are preven
 The scenarios demonstrate how operational and commercial performance indicators can support business improvement decisions.
 
 Further investigation is required to establish realistic targets, implementation costs and achievable business value.
+
+[↑ Back to Top](#business-value-assessment)

@@ -1,5 +1,16 @@
 # Dataset
 
+[← Back to Project Overview](../README.md)
+
+## Table of Contents
+
+- [Dataset Overview](#dataset-overview)
+- [Data Source and Licence](#data-source-and-licence)
+- [Directory Structure](#directory-structure)
+- [Data Preparation](#data-preparation)
+- [Database Import](#database-import)
+- [Responsible Data Handling](#responsible-data-handling)
+
 ## Dataset Overview
 
 This project uses the DataCo Smart Supply Chain dataset, which contains historical supply chain transactions covering orders, shipping, products, customers and financial performance.

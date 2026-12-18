@@ -8,6 +8,23 @@ This project evaluates historical supply chain transactions to identify operatio
 
 The analysis goes beyond reporting performance metrics by connecting business findings to recommended actions and measurable success indicators.
 
+## Table of Contents
+
+- [Business Objectives](#business-objectives)
+- [Dataset Overview](#dataset-overview)
+- [Technology Stack](#technology-stack)
+- [Project Workflow](#project-workflow)
+- [Interactive Power BI Dashboard](#interactive-power-bi-dashboard)
+- [Dashboard Walkthrough](#dashboard-walkthrough)
+- [Dashboard Overview](#dashboard-overview)
+- [Key Business Findings](#key-business-findings)
+- [Potential Business Value](#potential-business-value)
+- [Repository Structure](#repository-structure)
+- [Getting Started](#getting-started)
+- [Data Privacy and Validation](#data-privacy-and-validation)
+- [Further Documentation](#further-documentation)
+- [Limitations](#limitations)
+
 ## Business Objectives
 
 - Assess how effectively the business meets its shipping commitments.
@@ -219,3 +236,5 @@ Observed performance patterns do not establish causal relationships. Recommended
 MSc Data-Driven Design
 
 Data Analytics | Business Intelligence | Data & AI Solutions
+
+[↑ Back to Top](#supply-chain-intelligence)

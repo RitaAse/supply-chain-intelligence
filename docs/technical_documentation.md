@@ -1,5 +1,21 @@
 # Technical Documentation
 
+[← Back to Project Overview](../README.md)
+
+## Table of Contents
+
+- [Technology Stack](#1-technology-stack)
+- [Data Processing Workflow](#2-data-processing-workflow)
+- [Data Quality and Preparation](#3-data-quality-and-preparation)
+- [Feature Engineering](#4-feature-engineering)
+- [PostgreSQL Integration](#5-postgresql-integration)
+- [SQL Analysis](#6-sql-analysis)
+- [Power BI Development](#7-power-bi-development)
+- [KPI Definitions](#8-kpi-definitions)
+- [Financial Validation](#9-financial-validation)
+- [Data Privacy and Security](#10-data-privacy-and-security)
+- [Analytical Limitations](#11-analytical-limitations)
+
 ## 1. Technology Stack
 
 | Tool | Purpose |
@@ -168,3 +184,5 @@ Aggregate validation does not guarantee the accuracy of every individual transac
 The dataset does not provide sufficient information to establish operational root causes, actual customer delivery timestamps, payment settlement or the financial cost directly attributable to shipping delays.
 
 Recommendations are based on observed performance patterns and require further business investigation before implementation.
+
+[↑ Back to Top](#technical-documentation)
