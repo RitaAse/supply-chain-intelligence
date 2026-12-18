@@ -172,7 +172,11 @@ supply-chain-intelligence/
 ├── scripts/
 │   └── import_to_postgres.py
 ├── sql/
-│   └── supply_chain_analytics.sql
+│   └── 01_data_quality.sql
+    └── 02_core_kpis.sql
+    └── 03_delivery_analysis.sql
+    └── 04_logistics_analysis.sql
+    └── 05_business_analysis.sql
 ├── powerbi/
 ├── images/
 ├── docs/
